@@ -1,7 +1,7 @@
 ---
 title: "El profesor pose es hoy el buen profesor"
 date: 2026-05-03
-draft: false
+draft: true
 description: "Sobre la perversión silenciosa del oficio docente en los colegios públicos del suroeste antioqueño: cuando el espectáculo desplaza a la enseñanza y los administrativos lo aplauden."
 summary: "Una profesora histriónica recibe el galardón de 'buena docente' en un colegio público. La escena revela algo más grande: un sistema donde aparentar pesa más que ser, y donde los rectores premian el ruido en lugar de la sustancia."
 tags:
@@ -18,7 +18,6 @@ categories:
 slug: "profesor-pose-buen-profesor"
 author: "Andrés Felipe Hurtado"
 ---
-
 # El profesor _pose_ es hoy el buen profesor
 
 Hace poco escuché a gente de un colegio público hablar de una profesora, señalando que era muy buena docente. Me quedé un poco aturdido, porque había visto a esa persona en acción y me había dejado una sensación amarga. Después de observar una de sus clases pensé que esta profesión ya no se distinguía mucho de ser tiktoker. Todo el performance de esa muchacha no fue otra cosa que palabrería barata mezclada con ego frágil. Le presumía sus viajes a estos adolescentes de un pueblito en Antioquia para dar la impresión de ser alguien importante y de que lo que estaba por hacer era muy relevante. La sustancia no era gran cosa: una actividad muy sencilla en la que ella era la protagonista y no ellos. Lo poco que hacían merecía automáticamente un 5,0.

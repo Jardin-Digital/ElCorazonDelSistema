@@ -1,37 +1,36 @@
 ---
-title: "La paloma de la educación"
+title: "La crisis educativa vista desde el aula"
 date: 2026-04-01
 draft: false
-slug: "la-paloma-de-la-educacion"
-description: "Un docente proyecta 1917 en clase mientras Paloma Valencia diagnostica la educación desde afuera. Lo que ocurre adentro revela otra crisis."
+slug: "la-crisis-educativa-vista-desde-el-aula"
+description: "Los diagnósticos públicos suelen reducir la crisis educativa a resultados y vigilancia. El aula muestra una erosión más compleja de la atención, la autoridad y el cuidado de lo común."
 tags:
   - educación
   - Colombia
-  - política
   - docentes
   - aula
-  - Paloma Valencia
+  - política educativa
   - cine
   - Primera Guerra Mundial
 categories:
   - Educación
   - Reflexión
 weight: 0
-priority: baja
+priority: media
 ---
 
-# La paloma de la educación
+# La crisis educativa vista desde el aula
 
-Hoy, al llegar a la I.E. San Fernando, escuchaba a Paloma Valencia decir: “La educación en crisis. Nos estamos rajando”. Su diagnóstico insistía en los estudiantes repitentes y en la necesidad de evaluar a los docentes para subir el nivel. A su lado, Juan Daniel Oviedo, hoy su fórmula vicepresidencial, prometía “un gobierno de mucha ejecución”. Los oía y pensaba en la facilidad con que se diagnostica la escuela desde afuera, como si la crisis educativa pudiera reducirse a una tabla de resultados, a una cifra suelta o a una nueva ronda de vigilancia sobre el maestro.
+Aquella mañana, al llegar a la institución, escuchaba uno de los diagnósticos habituales sobre la educación colombiana: malos resultados, repitencia y necesidad de evaluar con mayor rigor a los docentes. Medir importa. Una institución pública debe rendir cuentas por lo que hace. El problema comienza cuando la escuela se reduce a una tabla de resultados y la responsabilidad vuelve a depositarse casi por completo sobre el maestro.
 
-No seguí pensando en eso porque tenía que alistar el televisor para proyectarles a los estudiantes, desde mi USB; 1917, de Sam Mendes. La llevé al grado 9°, en Ciencias Sociales, dentro del periodo en que trabajamos la Primera Guerra Mundial. Y mientras avanzaba la película, pensé que su mayor acierto no estaba solo en la estética, en los diálogos o en la forma de mostrar el horror, sino en que su puesta en escena se parecía demasiado a lo que tenía enfrente: atravesar el ruido, sostener una misión en medio del desgaste, avanzar entre cuerpos distraídos, obstáculos permanentes y un desorden constante que, sumado, termina volviéndose lo principal.
+Ese día debía preparar el televisor para proyectar *1917*, de Sam Mendes, en una clase de Ciencias Sociales de grado noveno sobre la Primera Guerra Mundial. Mientras avanzaba la película, pensé que uno de sus mayores aciertos no estaba solo en la técnica o en la representación del horror, sino en la experiencia de sostener una misión en medio del desgaste: avanzar entre interrupciones, ruido y obstáculos que, acumulados, terminan ocupando el centro de la jornada.
 
-Porque no pude profundizar en casi nada. Los estudiantes, en su mayoría, nos hicieron perder el tiempo a los pocos que de verdad queríamos ver la película, pausarla, explicar lo que ocurría y pensarla fue un reto en sí mismo, porque la mayor parte del tiempo la pierdo ''poniendo orden''. Tuve que llamar la atención a quienes no se despegaron del celular, a los que entraron comiendo ultraprocesados aunque se les había advertido varias veces que no debían ingresar alimentos, y a los muchos que decidieron dormir sobre el pupitre, como si el aula fuera apenas un lugar donde esperar a que el tiempo pase.
+La película ofrecía muchas posibilidades para detenernos, explicar una escena y discutir la guerra. Sin embargo, buena parte de la energía de la clase se fue en recuperar la atención, limitar el uso del celular, evitar el consumo de alimentos dentro del aula y recordar normas elementales de convivencia. Algunos estudiantes querían seguir la actividad; otros parecían estar allí únicamente mientras pasaba el tiempo.
 
-Después vino lo de siempre: insistir en el aseo, recordar que las canecas no son adornos, ver cómo los empaques de las chucherías terminaban en el piso aunque la basura estuviera a un metro. Y, para rematar, una estudiante me sacó del marco durante un buen rato: tuve que hacerle una anotación porque no dejó de caminar de un lado a otro buscando un conector eléctrico para cargar el celular; todo esto como último recurso después encaminarlo muchas veces; cuando la llamé al orden con asertividad y respeto, respondió con altivez y grosería.
+También fue necesario insistir en el cuidado del espacio: recoger empaques, usar las canecas y dejar en condiciones adecuadas un salón que sirve a todo el colegio. Una dificultad adicional relacionada con un teléfono terminó desplazando durante varios minutos el propósito académico de la sesión. Ninguno de estos incidentes, tomado por separado, parece extraordinario. Su efecto acumulado sí lo es.
 
-Entonces pensé que tal vez la película no había interrumpido el tema del día: lo había revelado. Porque el problema real de la educación no se deja captar desde la comodidad de un eslogan sobre repitencia ni se resuelve descargando, una vez más, la responsabilidad sobre los docentes. El aula muestra otra cosa: una erosión de la atención, del cuidado de lo común, de la autoridad mínima y del sentido mismo de estar allí. Y, sin embargo, cuando ese deterioro deja un salón sucio, una puerta dañada o un espacio destrozado, no paga el costo quien opina desde afuera, sino quien queda adentro, dando la cara.
+Entonces comprendí que la película no había interrumpido el tema de la clase: lo había revelado. Una parte de la crisis educativa no cabe en los indicadores más citados. Consiste en la erosión cotidiana de la atención, del cuidado de lo común, de la autoridad pedagógica mínima y del sentido de estar en la escuela. Esas condiciones también afectan el aprendizaje, pero rara vez ocupan el centro del debate público.
 
-Ahora debo decidir si vuelvo a llevar a estos estudiantes a esa aula, la única que sirve para todo el colegio. Porque si la dejan otra vez sucia y destruida, el señalado seré yo. Y quizá también sea yo al que después quieran castigar y señalar.
+Quien observa la educación desde afuera suele pedir resultados sin contabilizar el tiempo institucional consumido por problemas que exceden la enseñanza de una asignatura. Cuando el aula queda deteriorada o una actividad fracasa por falta de condiciones básicas, la responsabilidad visible recae sobre quien estaba al frente del grupo, aunque las causas sean acumulativas y sistémicas.
 
-- La gente que se llena la boca con soluciones la sistema tiene que pasar primero por un aula, probar en primera persona que es ser profesor de verdad.
+Evaluar a los docentes puede ser legítimo. Convertirlos en la explicación principal de la crisis no lo es. Una política educativa seria tendría que observar de manera sostenida lo que ocurre dentro de las aulas y reconocer que enseñar exige algo más que contenidos, métodos y buena voluntad: requiere condiciones sociales e institucionales que hagan posible la atención, el trabajo y el cuidado compartido.
